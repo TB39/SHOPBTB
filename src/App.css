@@ -159,3 +159,621 @@
   .footer-grid { grid-template-columns: repeat(2,1fr); gap: 25px 15px; padding-top: 32px; }.footer-about { grid-column: 1/-1; }.footer-bottom { align-items: start; flex-direction: column; gap: 7px; }
   .contact-modal { padding: 22px 18px; }
 }
+/* =====================================
+   BTB SHOWROOM - PRICE DISPLAY
+===================================== */
+
+/* BTB SHOWROOM - SINGLE PRICE */
+
+.car-price-single {
+  margin-top: 20px;
+  padding: 17px 18px;
+  border: 1px solid #e4eaf1;
+  border-radius: 10px;
+  background: #f7f9fc;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.car-price-single-label {
+  color: #718096;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+}
+
+.car-price-single-value {
+  color: #183453;
+  font-size: 22px;
+  font-weight: 750;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.car-price-single-source {
+  color: #3973ae;
+  font-size: 12px;
+  text-decoration: none;
+  line-height: 1.6;
+}
+
+.car-price-single-source:hover {
+  text-decoration: underline;
+}
+
+.car-card-bottom {
+  margin-top: 17px;
+}
+
+@media (max-width: 480px) {
+  .car-price-single-value {
+    font-size: 19px;
+  }
+}
+
+
+.source-link {
+  display: inline-block;
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .car-price-value {
+    font-size: 16px;
+  }
+
+  .car-price-item {
+    padding: 12px;
+  }
+}
+
+/* =====================================
+   BTB SHOWROOM - MULTI PAGE
+===================================== */
+
+.simple-page {
+  min-height: 55vh;
+  padding-top: 85px;
+  padding-bottom: 85px;
+}
+
+.simple-page h1 {
+  font-size: clamp(30px, 5vw, 48px);
+  margin: 16px 0;
+  color: #172b4d;
+}
+
+.simple-page h1 em {
+  color: #2868a8;
+}
+
+.simple-page p {
+  max-width: 780px;
+  line-height: 1.9;
+  color: #64748b;
+  margin-bottom: 18px;
+}
+
+.car-detail-page {
+  padding-top: 55px;
+  padding-bottom: 70px;
+}
+
+.car-detail-content {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 35px;
+  margin: 25px 0;
+  align-items: start;
+}
+
+.car-detail-content > img {
+  width: 100%;
+  display: block;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+.car-detail-info {
+  padding: 20px 0;
+}
+
+.car-detail-info h2 {
+  color: #172b4d;
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+.car-detail-info p {
+  line-height: 1.8;
+  color: #64748b;
+  margin-bottom: 18px;
+}
+
+.car-detail-page > a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #2868a8;
+}
+
+.nav a.active {
+  color: #2868a8;
+}
+
+@media (max-width: 768px) {
+  .car-detail-content {
+    grid-template-columns: 1fr;
+  }
+
+  .simple-page {
+    padding-top: 50px;
+    padding-bottom: 50px;
+  }
+}
+
+/* =====================================
+   BTB SHOWROOM - HOMEPAGE DESIGN
+===================================== */
+
+.home-section {
+  padding-top: 75px;
+  padding-bottom: 75px;
+}
+
+.home-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.home-section-heading h2 {
+  margin: 12px 0;
+  color: #14243b;
+  font-size: clamp(27px, 4vw, 38px);
+}
+
+.home-section-heading h2 em {
+  color: #3477bd;
+}
+
+.home-section-heading p {
+  color: #718096;
+  line-height: 1.7;
+}
+
+.home-view-all {
+  color: #2568aa;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.home-view-all:hover {
+  text-decoration: underline;
+}
+
+.home-centered-action {
+  text-align: center;
+  margin-top: 38px;
+}
+
+/* Brand section */
+
+.home-brands {
+  padding: 70px 0;
+  background: #f3f6fa;
+}
+
+.home-brand-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.home-brand-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 21px;
+  border: 1px solid #e3e8ef;
+  border-radius: 9px;
+  background: #fff;
+  color: #253b58;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.home-brand-item:hover {
+  border-color: #3477bd;
+  transform: translateY(-3px);
+}
+
+.home-brand-item span {
+  color: #3477bd;
+}
+
+/* Category section */
+
+.home-category-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.home-category-card {
+  position: relative;
+  min-height: 145px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  border: 1px solid #e0e6ed;
+  border-radius: 10px;
+  background: #fff;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.home-category-card:hover {
+  background: #14243b;
+  color: #fff;
+}
+
+.home-category-number {
+  color: #3477bd;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.home-category-card strong {
+  font-size: 19px;
+}
+
+.home-category-arrow {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  color: #3477bd;
+}
+
+/* Benefits */
+
+.home-benefits {
+  padding: 75px 0;
+  background: #101d30;
+  color: #fff;
+}
+
+.home-benefits .home-section-heading h2 {
+  color: #fff;
+}
+
+.home-benefits .home-section-heading p {
+  color: #b7c3d2;
+}
+
+.home-benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.home-benefit-grid article {
+  padding: 27px;
+  border: 1px solid rgba(255,255,255,0.15);
+  border-radius: 10px;
+  background: rgba(255,255,255,0.04);
+}
+
+.home-benefit-grid article > span {
+  color: #78a9e8;
+  font-weight: 700;
+}
+
+.home-benefit-grid h3 {
+  margin: 18px 0 10px;
+  font-size: 19px;
+}
+
+.home-benefit-grid p {
+  color: #bac6d5;
+  line-height: 1.8;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .home-brand-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .home-category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .home-section {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .home-section-heading {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .home-brand-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .home-category-grid,
+  .home-benefit-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* LAB 3 - CART BUTTON */
+.car-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.card-add-button {
+  padding: 10px 14px;
+  border: 1px solid #2868a8;
+  border-radius: 6px;
+  background: #2868a8;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.card-add-button:hover {
+  background: #1d4f83;
+}
+
+.cart-link {
+  padding: 10px 13px;
+  border: 1px solid #d9e2ed;
+  border-radius: 6px;
+  background: #fff;
+  color: #23466d;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* =====================================
+   LAB 3 - BTB CAR CART PANEL
+===================================== */
+
+.cart-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: flex;
+  justify-content: flex-end;
+  background: rgba(10, 22, 38, 0.48);
+}
+
+.cart-panel {
+  width: min(460px, 100%);
+  height: 100%;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  padding: 25px;
+  background: #fff;
+  box-shadow: -10px 0 35px rgba(0, 0, 0, 0.12);
+  animation: cartSlideIn 0.25s ease;
+}
+
+@keyframes cartSlideIn {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+.cart-panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #e7ebf0;
+}
+
+.cart-panel-head h2 {
+  margin: 8px 0;
+  color: #172b4d;
+  font-size: 23px;
+}
+
+.cart-panel-head p {
+  color: #718096;
+  font-size: 13px;
+}
+
+.cart-panel-close {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  background: #fff;
+  color: #34465e;
+  cursor: pointer;
+}
+
+.cart-panel-empty {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+.cart-panel-empty > span {
+  font-size: 45px;
+}
+
+.cart-panel-empty h3 {
+  color: #172b4d;
+  margin: 16px 0 8px;
+}
+
+.cart-panel-empty p {
+  color: #718096;
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.cart-panel-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.cart-panel-item {
+  display: grid;
+  grid-template-columns: 95px minmax(0, 1fr) auto;
+  gap: 13px;
+  padding: 20px 0;
+  border-bottom: 1px solid #e8edf2;
+  align-items: start;
+}
+
+.cart-panel-item > img {
+  width: 95px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 7px;
+}
+
+.cart-panel-item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.cart-panel-item-info > span {
+  color: #3973ae;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.cart-panel-item-info > strong {
+  color: #1a2e48;
+  font-size: 15px;
+}
+
+.cart-panel-item-info > p {
+  color: #64748b;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.cart-panel-quantity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 5px;
+}
+
+.cart-panel-quantity button {
+  width: 29px;
+  height: 29px;
+  border: 1px solid #dce4ed;
+  border-radius: 5px;
+  background: #f8fafc;
+  cursor: pointer;
+}
+
+.cart-panel-quantity span {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.cart-panel-remove {
+  padding: 5px;
+  border: 0;
+  background: transparent;
+  color: #b54747;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.cart-panel-footer {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px solid #e7ebf0;
+}
+
+.cart-panel-total {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cart-panel-total span {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.cart-panel-total strong {
+  color: #1b4775;
+  font-size: 25px;
+}
+
+.cart-panel-note {
+  margin-top: 10px;
+  color: #718096;
+  font-size: 11px;
+  line-height: 1.7;
+}
+
+.cart-panel-contact {
+  width: 100%;
+  margin-top: 18px;
+}
+
+.cart-panel-contact:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+  .cart-panel {
+    padding: 18px;
+  }
+
+  .cart-panel-item {
+    grid-template-columns: 75px minmax(0, 1fr) auto;
+    gap: 9px;
+  }
+
+  .cart-panel-item > img {
+    width: 75px;
+    height: 65px;
+  }
+}
